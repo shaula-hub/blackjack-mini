@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+
+    color-scheme: light dark;
+    color: rgba(255, 255, 255, 0.87);
+    background-color: #242424;
+
+    --container-border-color: #ffffff; /* White - change to #90EE90 for light green, etc */
+    /* White (current) */
+    --container-border-color: #ffffff;
+
+    /* Light green */
+    --container-border-color: #90EE90;
+
+    /* Gold */
+    --container-border-color: #FFD700;
+
+    /* Light gray */
+    --container-border-color: #CCCCCC;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+    background-color: var(--tg-theme-bg-color, #ffffff);
+    color: var(--tg-theme-text-color, #000000);
+    overflow-x: hidden;
+  }
+  
+  #root {
+    width: 100vw;
+    min-height: 100vh;
+    padding: 8px;
+    box-sizing: border-box;
+  }
+  
+  /* Mobile-first responsive design */
+  @media (max-width: 768px) {
+    #root {
+      padding: 4px;
+    }
+  }
